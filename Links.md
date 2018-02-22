@@ -19,4 +19,5 @@ Facebook
 ## Links Related To Company History DOT Company Overview 
 - https://safer.fmcsa.dot.gov/query.asp?query_type=queryCarrierSnapshot&query_param=USDOT&query_string=1440393
 
-INDEED (where company posts jobs) https://www.indeed.com/cmp/Thor-Xpress-Transport-1/jobs
+INDEED (where company posts jobs) 
+- https://www.indeed.com/cmp/Thor-Xpress-Transport-1/jobs
