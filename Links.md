@@ -3,6 +3,9 @@
 GIT REPO 
 - https://github.com/glitchtank/ThorXpress
 
+Trello 
+- https://trello.com/b/42QC9isJ/glitchtank-thorxpress
+
 API - apiary 
 - https://app.apiary.io/thorxpress/settings
 
